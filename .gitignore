@@ -1,0 +1,22 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+.aws/
+.agents/
+.codex/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local datasets and databases
+data/raw/
+data/processed/
+data/exports/
+*.sqlite
+*.sqlite3
+*.db
