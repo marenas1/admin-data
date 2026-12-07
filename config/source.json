@@ -1,0 +1,8 @@
+{
+  "dataset_id": "mwzb-yiwb",
+  "resource_url": "https://data.cityofnewyork.us/resource/mwzb-yiwb.json",
+  "metadata_url": "https://data.cityofnewyork.us/api/views/mwzb-yiwb.json",
+  "minimum_fiscal_year": 2022,
+  "page_size": 50000
+}
+

@@ -1,0 +1,7 @@
+[project]
+name = "nyc-fiscal-analytics"
+version = "0.1.0"
+description = "Reproducible analysis of NYC budget releases"
+requires-python = ">=3.11"
+dependencies = ["psycopg[binary]>=3.2,<4"]
+

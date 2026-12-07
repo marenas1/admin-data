@@ -1,0 +1,7 @@
+# Initial analysis: FY2027 Department of Buildings
+
+The Department of Buildings' FY2027 expense financial plan increased from **$213,651,608** in the February 17, 2026 Preliminary release to **$224,877,849** in the May 12 Executive release, then to **$233,104,951** in the June 30 Adopted release. The changes were **+$11,226,241** and **+$8,227,102**, respectively. These are changes between published plans, not actual expenditures or evidence of a particular cause.
+
+The June amount matches the FY2027 adopted appropriation in [OMB's published agency report](https://www.nyc.gov/assets/omb/downloads/pdf/adopt26/cbgeo6-26.pdf#page=181). The February and May values and changes come from the `agency_budget_totals.csv` and `agency_plan_changes.csv` exports derived from [OMB Expense Budget on NYC Open Data](https://data.cityofnewyork.us/City-Government/Expense-Budget/mwzb-yiwb). The checked source snapshot is SHA-256 `e62af539762ca2f60f28a04f134f205dd841e3fcf9b873cc67ef354713a91790`; downloaded snapshots may change later.
+
+The dataset did not include a distinct November 2026 publication vintage when checked on December 5, 2026. These figures omit that update. Agency classifications are incomplete; department rankings are partial and must disclose the accounts excluded. Sums of agency appropriations can include intra-city transactions and should not be presented as the City's net budget without reconciliation. See [validation notes](phase0_validation.md) and the [data dictionary](data_dictionary.md).

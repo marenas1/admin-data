@@ -1,0 +1,142 @@
+agency_number,source_agency_name,classification,evidence,scope
+002,MAYORALTY,unresolved,Unreviewed for department ranking,20260630
+003,BOARD OF ELECTIONS,unresolved,Unreviewed for department ranking,20260630
+004,CAMPAIGN FINANCE BOARD,unresolved,Unreviewed for department ranking,20260630
+008,OFFICE OF THE ACTUARY,unresolved,Unreviewed for department ranking,20260630
+010,BOROUGH PRESIDENT - MANHATTAN,unresolved,Unreviewed for department ranking,20260630
+011,BOROUGH PRESIDENT BRONX,unresolved,Unreviewed for department ranking,20260630
+012,BOROUGH PRESIDENT - BROOKLYN,unresolved,Unreviewed for department ranking,20260630
+013,BOROUGH PRESIDENT - QUEENS,unresolved,Unreviewed for department ranking,20260630
+014,BOROUGH PRESIDENT STATEN ISLAND,unresolved,Unreviewed for department ranking,20260630
+015,OFFICE OF THE COMPTROLLER,unresolved,Unreviewed for department ranking,20260630
+017,DEPARTMENT OF EMERGENCY MANAGEMENT,unresolved,Unreviewed for department ranking,20260630
+021,OFFICE OF ADMINISTRATIVE TAX APPEALS,unresolved,Unreviewed for department ranking,20260630
+025,LAW DEPARTMENT,unresolved,Unreviewed for department ranking,20260630
+030,DEPARTMENT OF CITY PLANNING,unresolved,Unreviewed for department ranking,20260630
+032,DEPARTMENT OF INVESTIGATION,unresolved,Unreviewed for department ranking,20260630
+035,NEW YORK RESEARCH LIBRARIES,unresolved,Unreviewed for department ranking,20260630
+037,NEW YORK PUBLIC LIBRARY,unresolved,Unreviewed for department ranking,20260630
+038,BROOKLYN PUBLIC LIBRARY,unresolved,Unreviewed for department ranking,20260630
+039,QUEENS BOROUGH PUBLIC LIBRARY,unresolved,Unreviewed for department ranking,20260630
+040,DEPARTMENT OF EDUCATION,department,OMB FY2027 agency label; operating department,20260630
+042,CITY UNIVERSITY OF NEW YORK,unresolved,Unreviewed for department ranking,20260630
+054,CIVILIAN COMPLAINT REVIEW BOARD,unresolved,Unreviewed for department ranking,20260630
+056,POLICE DEPARTMENT,department,OMB FY2027 agency label; operating department,20260630
+057,FIRE DEPARTMENT,department,OMB FY2027 agency label; operating department,20260630
+058,OFFICE OF COMMUNITY SAFETY,unresolved,Unreviewed for department ranking,20260630
+063,DEPARTMENT OF VETERANS' SERVICES,unresolved,Unreviewed for department ranking,20260630
+068,ADMIN FOR CHILDREN'S SERVICES,department,OMB FY2027 agency label; operating department,20260630
+069,DEPARTMENT OF SOCIAL SERVICES,department,OMB FY2027 agency label; operating department,20260630
+071,DEPARTMENT OF HOMELESS SERVICES,department,OMB FY2027 agency label; operating department,20260630
+072,DEPARTMENT OF CORRECTION,department,OMB FY2027 agency label; operating department,20260630
+073,BOARD OF CORRECTION,unresolved,Unreviewed for department ranking,20260630
+095,PENSION CONTRIBUTIONS,central_account,OMB FY2027 agency label; classification reviewed by budget-account role,20260630
+098,MISCELLANEOUS,central_account,OMB FY2027 agency label; classification reviewed by budget-account role,20260630
+099,DEBT SERVICE,central_account,OMB FY2027 agency label; classification reviewed by budget-account role,20260630
+101,PUBLIC ADVOCATE,unresolved,Unreviewed for department ranking,20260630
+102,CITY COUNCIL,unresolved,Unreviewed for department ranking,20260630
+103,CITY CLERK,unresolved,Unreviewed for department ranking,20260630
+125,DEPARTMENT FOR THE AGING,unresolved,Unreviewed for department ranking,20260630
+126,DEPARTMENT OF CULTURAL AFFAIRS,unresolved,Unreviewed for department ranking,20260630
+127,FINANCIAL INFORMATION SERVICE AGENCY,unresolved,Unreviewed for department ranking,20260630
+128,OFFICE OF CRIMINAL JUSTICE,unresolved,Unreviewed for department ranking,20260630
+131,OFFICE OF PAYROLL ADMINISTRATION,unresolved,Unreviewed for department ranking,20260630
+132,INDEPENDENT BUDGET OFFICE,unresolved,Unreviewed for department ranking,20260630
+133,EQUAL EMPLOYMENT PRACTICES COMMISSION,unresolved,Unreviewed for department ranking,20260630
+134,CIVIL SERVICE COMMISSION,unresolved,Unreviewed for department ranking,20260630
+136,LANDMARKS PRESERVATION COMM.,unresolved,Unreviewed for department ranking,20260630
+156,NYC TAXI AND LIMOUSINE COMM,unresolved,Unreviewed for department ranking,20260630
+213,OFFICE OF RACIAL EQUITY,unresolved,Unreviewed for department ranking,20260630
+215,COMMISSION ON RACIAL EQUITY,unresolved,Unreviewed for department ranking,20260630
+226,COMMISSION ON HUMAN RIGHTS,unresolved,Unreviewed for department ranking,20260630
+260,DEPARTMENT OF YOUTH & COMMUNITY DEV,department,OMB FY2027 agency label; operating department,20260630
+312,CONFLICTS OF INTEREST BOARD,unresolved,Unreviewed for department ranking,20260630
+313,OFFICE OF COLLECTIVE BARGAINING,unresolved,Unreviewed for department ranking,20260630
+341,MANHATTAN COMMUNITY BOARD #1,unresolved,Unreviewed for department ranking,20260630
+342,MANHATTAN COMMUNITY BOARD #2,unresolved,Unreviewed for department ranking,20260630
+343,MANHATTAN COMMUNITY BOARD #3,unresolved,Unreviewed for department ranking,20260630
+344,MANHATTAN COMMUNITY BOARD #4,unresolved,Unreviewed for department ranking,20260630
+345,MANHATTAN COMMUNITY BOARD #5,unresolved,Unreviewed for department ranking,20260630
+346,MANHATTAN COMMUNITY BOARD #6,unresolved,Unreviewed for department ranking,20260630
+347,MANHATTAN COMMUNITY BOARD #7,unresolved,Unreviewed for department ranking,20260630
+348,MANHATTAN COMMUNITY BOARD #8,unresolved,Unreviewed for department ranking,20260630
+349,MANHATTAN COMMUNITY BOARD #9,unresolved,Unreviewed for department ranking,20260630
+350,MANHATTAN COMMUNITY BOARD #10,unresolved,Unreviewed for department ranking,20260630
+351,MANHATTAN COMMUNITY BOARD #11,unresolved,Unreviewed for department ranking,20260630
+352,MANHATTAN COMMUNITY BOARD #12,unresolved,Unreviewed for department ranking,20260630
+381,BRONX COMMUNITY BOARD #1,unresolved,Unreviewed for department ranking,20260630
+382,BRONX COMMUNITY BOARD #2,unresolved,Unreviewed for department ranking,20260630
+383,BRONX COMMUNITY BOARD #3,unresolved,Unreviewed for department ranking,20260630
+384,BRONX COMMUNITY BOARD #4,unresolved,Unreviewed for department ranking,20260630
+385,BRONX COMMUNITY BOARD #5,unresolved,Unreviewed for department ranking,20260630
+386,BRONX COMMUNITY BOARD #6,unresolved,Unreviewed for department ranking,20260630
+387,BRONX COMMUNITY BOARD #7,unresolved,Unreviewed for department ranking,20260630
+388,BRONX COMMUNITY BOARD #8,unresolved,Unreviewed for department ranking,20260630
+389,BRONX COMMUNITY BOARD #9,unresolved,Unreviewed for department ranking,20260630
+390,BRONX COMMUNITY BOARD #10,unresolved,Unreviewed for department ranking,20260630
+391,BRONX COMMUNITY BOARD #11,unresolved,Unreviewed for department ranking,20260630
+392,BRONX COMMUNITY BOARD #12,unresolved,Unreviewed for department ranking,20260630
+431,QUEENS COMMUNITY BOARD #1,unresolved,Unreviewed for department ranking,20260630
+432,QUEENS COMMUNITY BOARD #2,unresolved,Unreviewed for department ranking,20260630
+433,QUEENS COMMUNITY BOARD #3,unresolved,Unreviewed for department ranking,20260630
+434,QUEENS COMMUNITY BOARD #4,unresolved,Unreviewed for department ranking,20260630
+435,QUEENS COMMUNITY BOARD #5,unresolved,Unreviewed for department ranking,20260630
+436,QUEENS COMMUNITY BOARD #6,unresolved,Unreviewed for department ranking,20260630
+437,QUEENS COMMUNITY BOARD #7,unresolved,Unreviewed for department ranking,20260630
+438,QUEENS COMMUNITY BOARD #8,unresolved,Unreviewed for department ranking,20260630
+439,QUEENS COMMUNITY BOARD #9,unresolved,Unreviewed for department ranking,20260630
+440,QUEENS COMMUNITY BOARD #10,unresolved,Unreviewed for department ranking,20260630
+441,QUEENS COMMUNITY BOARD #11,unresolved,Unreviewed for department ranking,20260630
+442,QUEENS COMMUNITY BOARD #12,unresolved,Unreviewed for department ranking,20260630
+443,QUEENS COMMUNITY BOARD #13,unresolved,Unreviewed for department ranking,20260630
+444,QUEENS COMMUNITY BOARD #14,unresolved,Unreviewed for department ranking,20260630
+471,BROOKLYN COMMUNITY BOARD #1,unresolved,Unreviewed for department ranking,20260630
+472,BROOKLYN COMMUNITY BOARD #2,unresolved,Unreviewed for department ranking,20260630
+473,BROOKLYN COMMUNITY BOARD #3,unresolved,Unreviewed for department ranking,20260630
+474,BROOKLYN COMMUNITY BOARD #4,unresolved,Unreviewed for department ranking,20260630
+475,BROOKLYN COMMUNITY BOARD #5,unresolved,Unreviewed for department ranking,20260630
+476,BROOKLYN COMMUNITY BOARD #6,unresolved,Unreviewed for department ranking,20260630
+477,BROOKLYN COMMUNITY BOARD #7,unresolved,Unreviewed for department ranking,20260630
+478,BROOKLYN COMMUNITY BOARD #8,unresolved,Unreviewed for department ranking,20260630
+479,BROOKLYN COMMUNITY BOARD #9,unresolved,Unreviewed for department ranking,20260630
+480,BROOKLYN COMMUNITY BOARD #10,unresolved,Unreviewed for department ranking,20260630
+481,BROOKLYN COMMUNITY BOARD #11,unresolved,Unreviewed for department ranking,20260630
+482,BROOKLYN COMMUNITY BOARD #12,unresolved,Unreviewed for department ranking,20260630
+483,BROOKLYN COMMUNITY BOARD #13,unresolved,Unreviewed for department ranking,20260630
+484,BROOKLYN COMMUNITY BOARD #14,unresolved,Unreviewed for department ranking,20260630
+485,BROOKLYN COMMUNITY BOARD #15,unresolved,Unreviewed for department ranking,20260630
+486,BROOKLYN COMMUNITY BOARD #16,unresolved,Unreviewed for department ranking,20260630
+487,BROOKLYN COMMUNITY BOARD #17,unresolved,Unreviewed for department ranking,20260630
+488,BROOKLYN COMMUNITY BOARD #18,unresolved,Unreviewed for department ranking,20260630
+491,STATEN ISLAND COMMUNITY BOARD #1,unresolved,Unreviewed for department ranking,20260630
+492,STATEN ISLAND COMMUNITY BOARD #2,unresolved,Unreviewed for department ranking,20260630
+493,STATEN ISLAND COMMUNITY BOARD #3,unresolved,Unreviewed for department ranking,20260630
+781,DEPARTMENT OF PROBATION,department,OMB FY2027 agency label; operating department,20260630
+801,DEPARTMENT OF SMALL BUSINESS SERVICES,department,OMB FY2027 agency label; operating department,20260630
+806,HOUSING PRESERVATION AND DEVELOPMENT,department,OMB FY2027 agency label; operating department,20260630
+810,DEPARTMENT OF BUILDINGS,department,OMB FY2027 agency label; operating department,20260630
+816,DEPARTMENT OF HEALTH AND MENTAL HYGIENE,department,OMB FY2027 agency label; operating department,20260630
+819,HEALTH AND HOSPITALS CORP,unresolved,Unreviewed for department ranking,20260630
+820,OFFICE OF ADMIN TRIALS & HEARINGS,unresolved,Unreviewed for department ranking,20260630
+826,DEPARTMENT OF ENVIRONMENTAL PROTECT.,department,OMB FY2027 agency label; operating department,20260630
+827,DEPARTMENT OF SANITATION,department,OMB FY2027 agency label; operating department,20260630
+829,BUSINESS INTEGRITY COMMISSION,unresolved,Unreviewed for department ranking,20260630
+836,DEPARTMENT OF FINANCE,department,OMB FY2027 agency label; operating department,20260630
+841,DEPARTMENT OF TRANSPORTATION,department,OMB FY2027 agency label; operating department,20260630
+846,DEPARTMENT OF PARKS AND RECREATION,department,OMB FY2027 agency label; operating department,20260630
+850,DEPARTMENT OF DESIGN & CONSTRUCTION,department,OMB FY2027 agency label; operating department,20260630
+856,DEPARTMENT OF CITYWIDE ADMIN SERVICE,department,OMB FY2027 agency label; operating department,20260630
+858,DEPARTMENT OF INFO TECH & TELECOMM,unresolved,Unreviewed for department ranking,20260630
+860,DEPARTMENT OF RECORDS & INFORMATION SVS,department,OMB FY2027 agency label; operating department,20260630
+866,DEPT OF CONSUMER & WORKER PROTECTION,department,OMB FY2027 agency label; operating department,20260630
+901,DISTRICT ATTORNEY NEW YORK COUNTY,unresolved,Unreviewed for department ranking,20260630
+902,DISTRICT ATTORNEY BRONX COUNTY,unresolved,Unreviewed for department ranking,20260630
+903,DISTRICT ATTORNEY KINGS COUNTY,unresolved,Unreviewed for department ranking,20260630
+904,DISTRICT ATTORNEY QUEENS COUNTY,unresolved,Unreviewed for department ranking,20260630
+905,DISTRICT ATTORNEY RICHMOND COUNTY,unresolved,Unreviewed for department ranking,20260630
+906,OFFICE OF PROSECUTION SPEC NARCO,unresolved,Unreviewed for department ranking,20260630
+941,PUBLIC ADMINISTRATOR-NEW YORK COUNTY,unresolved,Unreviewed for department ranking,20260630
+942,PUBLIC ADMINISTRATOR-BRONX COUNTY,unresolved,Unreviewed for department ranking,20260630
+943,PUBLIC ADMINISTRATOR-KINGS COUNTY,unresolved,Unreviewed for department ranking,20260630
+944,PUBLIC ADMINISTRATOR- QUEENS COUNTY,unresolved,Unreviewed for department ranking,20260630
+945,PUBLIC ADMINISTRATOR-RICHMOND COUNTY,unresolved,Unreviewed for department ranking,20260630
